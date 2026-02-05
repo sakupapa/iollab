@@ -1,0 +1,15 @@
+- hosts: MBH
+  gather_facts: no 
+
+  tasks:
+    - name: show running-config 
+      cisco.ios.ios_command:
+        commands:
+          - show running-config
+      register: result
+
+    - name: save result0 to file
+      copy:
+        content: "{{ result.stdout[0] }}"
+        dest: "./{{ ansible_host }}-startup.cfg"
+

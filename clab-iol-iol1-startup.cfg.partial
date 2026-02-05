@@ -1,0 +1,5 @@
+hostname iol1
+!
+interface Ethernet0/1
+ ip address 10.0.0.1 255.255.255.0
+!

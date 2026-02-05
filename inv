@@ -1,0 +1,9 @@
+[MBH]
+clab-iol-iol1
+clab-iol-iol2
+[MBH:vars]
+ansible_connection=ansible.netcommon.network_cli
+ansible_network_cli_ssh_type=paramiko
+ansible_network_os=ios
+ansible_user=admin
+ansible_password=admin
