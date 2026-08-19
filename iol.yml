@@ -5,11 +5,11 @@ topology:
   nodes:
     iol1:
       kind: cisco_iol
-      image: vrnetlab/cisco_iol:17-16-01a
+      image: vrnetlab/cisco_iol:17.16.01a
       startup-config: clab-iol-iol1-startup.cfg.partial
     iol2:
       kind: cisco_iol
-      image: vrnetlab/cisco_iol:17-16-01a
+      image: vrnetlab/cisco_iol:17.16.01a
       startup-config: clab-iol-iol2-startup.cfg.partial
 
   links:
